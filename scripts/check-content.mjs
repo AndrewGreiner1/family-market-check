@@ -35,6 +35,27 @@ const guideText = fs.readFileSync(path.join(root, 'src/content/guide.js'), 'utf8
 const terms = guide.glossary.map((entry) => entry.term);
 if (!terms.includes('P/E ratio')) problems.push('Glossary is missing P/E ratio.');
 if (!terms.includes('Market cap')) problems.push('Glossary is missing Market cap.');
+['Cost basis', 'Wash sale', 'Form 1099-B', 'Form 1099-DIV', 'Roth IRA', '401(k)', 'Required minimum distribution'].forEach(
+  (term) => {
+    if (!terms.includes(term)) problems.push(`Glossary is missing ${term}.`);
+  },
+);
+const topicTitles = guide.topics.map((topic) => topic.title);
+['Taxes and investing', 'IRAs and retirement accounts'].forEach((title) => {
+  if (!topicTitles.includes(title)) problems.push(`Learn is missing “${title}”.`);
+});
+[
+  'It is not tax advice or financial advice',
+  'For 2026, the IRS says contributions to all of your traditional IRAs and Roth IRAs together',
+  '$7,500 ($8,600 if you are age 50 or older)',
+  '$24,500',
+  'between $153,000 and $168,000',
+  'age 73',
+  'within 30 days before or after',
+  'irs.gov/taxtopics/tc409',
+  'irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits',
+  'irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits',
+].forEach((phrase) => mustInclude(guideText, phrase, 'guide'));
 if (guide.steps.length !== 7) problems.push(`Checklist should have 7 steps, found ${guide.steps.length}.`);
 if (guide.resources.length !== 3) problems.push('Official sources should list Investor.gov, FINRA, and the IRS.');
 

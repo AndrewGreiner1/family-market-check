@@ -33,6 +33,8 @@ Checklist ticks are saved in the browser with `localStorage`. They stay on that 
 
 - How the stock market works
 - How an individual stock works
+- Taxes and investing in the U.S., with IRS links on any dollar figure
+- IRAs and retirement accounts, including a teaching order that is not a personal plan
 - Key terms, including P/E and market cap, with a search box
 - First steps before you buy, with tick boxes
 - Official sources: Investor.gov, FINRA, and the IRS
@@ -42,7 +44,7 @@ Guide text lives in `src/content/guide.js`. It follows the beginner’s guide an
 
 **Briefings**
 
-- A feed labeled Morning or Evening, with the date, newest first
+- A feed labeled Morning or Evening, with the date, newest first. The top card is larger and shows that note’s full bottom line. Older notes stay in the smaller cards.
 - On the same date, the evening recap is listed above the morning note
 - A reader for each briefing
 - A Sample label when the file says `"sample": true`
