@@ -27,18 +27,28 @@ export function Feed() {
             <p className="excerpt">Add a file in content/briefings and this list will pick it up.</p>
           </article>
         ) : null}
-        {briefings.map((briefing) => (
-          <Link className="feed-card" to={`/briefings/${briefing.id}`} key={briefing.id}>
-            <div className="feed-kicker">
-              <span className="section-label">{sessionName(briefing.session)}</span>
-              {briefing.sample ? <span className="sample-flag">Sample</span> : null}
-              <span className="feed-date">{formatDate(briefing.date)}</span>
-            </div>
-            <h2>{briefing.title}</h2>
-            <p className="excerpt">{briefing.bottomLine}</p>
-            <span className="more">Read briefing</span>
-          </Link>
-        ))}
+        {briefings.map((briefing, index) => {
+          const featured = index === 0;
+          return (
+            <Link
+              className={featured ? 'feed-card featured' : 'feed-card'}
+              to={`/briefings/${briefing.id}`}
+              key={briefing.id}
+            >
+              <div className="feed-kicker">
+                <span className="section-label">{sessionName(briefing.session)}</span>
+                {briefing.sample ? <span className="sample-flag">Sample</span> : null}
+                {featured ? <span className="latest-flag">Latest</span> : null}
+                <span className="feed-date">{formatDate(briefing.date)}</span>
+              </div>
+              <div className={featured ? 'featured-body' : 'feed-body'}>
+                <h2>{briefing.title}</h2>
+                <p className="excerpt">{briefing.bottomLine}</p>
+                <span className="more">Read briefing</span>
+              </div>
+            </Link>
+          );
+        })}
       </div>
     </div>
   );
