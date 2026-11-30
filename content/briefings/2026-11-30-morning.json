@@ -1,0 +1,395 @@
+{
+  "date": "2026-11-30",
+  "session": "morning",
+  "title": "Midday Briefing",
+  "kicker": "As of 12:22–12:36 p.m. ET · Market still open",
+  "sample": true,
+  "bottomLine": "U.S. stocks are higher at midday, with technology in the lead: the Nasdaq is up about 1.2%, the S&P 500 about 0.5%, and the Dow is little changed. AI-related names are doing the heavy lifting — Anthropic, Micron, and Oracle among them — and Tesla and SpaceX each rose more than 1% after a Wall Street Journal report that a merger could come together by year-end or early 2027. Friday’s jobs report is the week’s main event, ahead of the Fed’s Dec. 8–9 meeting, where a stronger labor report could support a rate hike.",
+  "sections": [
+    {
+      "title": "Key numbers",
+      "blocks": [
+        {
+          "type": "note",
+          "text": "Intraday snapshots from [Yahoo Finance](https://finance.yahoo.com/quote/%5EGSPC/), as of 12:22–12:36 p.m. ET. The cash session is still open; these are not closing prints. Changes are versus Friday’s close (Nov. 27)."
+        },
+        { "type": "label", "text": "Indexes" },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "label": "S&P 500",
+              "value": "7,337.19",
+              "change": "+39.70 (+0.54%)",
+              "tone": "up",
+              "note": "12:36 p.m. ET"
+            },
+            {
+              "label": "Dow Jones",
+              "value": "50,811.44",
+              "change": "+36.50 (+0.07%)",
+              "tone": "up",
+              "note": "12:36 p.m. ET"
+            },
+            {
+              "label": "Nasdaq Composite",
+              "value": "24,418.94",
+              "change": "+289.44 (+1.20%)",
+              "tone": "up",
+              "note": "12:36 p.m. ET"
+            },
+            {
+              "label": "Russell 2000",
+              "value": "2,750.66",
+              "change": "+0.36 (+0.01%)",
+              "tone": "up",
+              "note": "12:22 p.m. ET"
+            }
+          ]
+        },
+        { "type": "label", "text": "Rates, commodities, and other" },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "label": "10-year yield",
+              "value": "4.970%",
+              "change": "+3.4 bp",
+              "tone": "up",
+              "note": "12:22 p.m. ET"
+            },
+            {
+              "label": "WTI crude (Jan ’27)",
+              "value": "$83.71",
+              "change": "+0.76%",
+              "tone": "up",
+              "note": "12:27 p.m. ET"
+            },
+            {
+              "label": "Gold (Feb ’27)",
+              "value": "$3,660.50",
+              "change": "−0.22%",
+              "tone": "down",
+              "note": "12:27 p.m. ET"
+            },
+            {
+              "label": "Bitcoin",
+              "value": "$58,934.82",
+              "change": "−1.77%",
+              "tone": "down",
+              "note": "12:36 p.m. ET"
+            },
+            {
+              "label": "U.S. dollar (DXY)",
+              "value": "104.54",
+              "change": "+0.50%",
+              "tone": "up",
+              "note": "12:27 p.m. ET"
+            },
+            {
+              "label": "VIX",
+              "value": "22.37",
+              "change": "−6.04%",
+              "tone": "down",
+              "note": "12:22 p.m. ET"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "What’s moving markets",
+      "blocks": [
+        {
+          "type": "stories",
+          "items": [
+            {
+              "title": "Tech leads at midday, but November is still down",
+              "text": "As of CNBC’s 12:28 p.m. ET update, the Nasdaq was up 1.3%, the S&P 500 0.6%, and the Dow about 0.1%, with Anthropic up 7%, Micron 6%, Oracle 2%, and AMD 1%. Last week the Nasdaq surged nearly 7%, and the Dow and S&P 500 each advanced more than 5% — the Dow’s biggest week since October 2022 and the S&P’s best since April 2025. Even so, all three indexes remain in the red for November: the Nasdaq is off about 4%, the S&P 500 about 3%, and the Dow almost 2%. [CNBC](https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html)"
+            },
+            {
+              "title": "Tesla and SpaceX are nearing a merger, the Journal reports",
+              "text": "The Wall Street Journal, citing people familiar with the matter, reported Sunday that an all-stock merger could come together near the end of 2026 or early in 2027. CNBC said Tesla and SpaceX each have a market value above $1.6 trillion, and that both stocks were up more than 1% on Monday. CLSA upgraded Tesla to outperform from hold and raised its price target to $520 from $400. [CNBC](https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html)"
+            },
+            {
+              "title": "Cyber Monday spending is forecast to top $15 billion",
+              "text": "Adobe expects online spending today in a $15.2 billion to $15.7 billion range, which would be a new record. That follows $13.1 billion of online spending on Black Friday, up 11.1% from a year ago, with electronics expected to lead today’s discounts. [CNBC](https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html)"
+            },
+            {
+              "title": "Morgan Stanley says the next leg of the bull market is beginning",
+              "text": "In a note quoted by Fortune today, Morgan Stanley chief U.S. equity strategist Mike Wilson wrote that last week’s re-test of the lows “reinforces our view that the correction that began in June is complete,” and that “the next leg of the bull market is beginning.” He urged investors not to wait for an official all-clear, pointing to cyclical stocks and some AI-related names such as Broadcom, TSMC, and ASML. This is a firm’s view, not advice. [Fortune](https://fortune.com/2026/11/30/stock-market-outlook-correction-bottom-next-phase-bull-market-fed-rate-hikes-ai-shares/)"
+            },
+            {
+              "title": "Oil is firmer, still headed for a weak November",
+              "text": "WTI January futures were $83.71, up 0.76%, at 12:27 p.m. ET. CNBC reported this morning that Brent and WTI were on track to fall more than 18% in November — the first monthly decline since June — after OPEC+ failed to agree on production baselines over the weekend. A recovery in Middle East exports has weighed on prices, while attacks on tankers in the Strait of Hormuz and hits on Saudi energy facilities have capped the drop. [Yahoo Finance](https://finance.yahoo.com/quote/CL=F/) · [CNBC](https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html)"
+            },
+            {
+              "title": "Huang’s Washington appearances are a hurdle this week",
+              "text": "Nvidia rallied about 20% last week after Jensen Huang’s return as CEO, CNBC reported, and the stock was up 1% on Monday. Those gains could come under pressure as Huang attends multiple congressional hearings this week on whether a reported relationship with an alleged Chinese spy threatened U.S. national security. [CNBC](https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Jobs Report",
+      "blocks": [
+        {
+          "type": "note",
+          "text": "Latest official snapshot: the October Employment Situation, released Friday, Nov. 6, by the [BLS](https://www.bls.gov/news.release/empsit.htm)."
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "label": "Nonfarm payrolls",
+              "value": "+165,000",
+              "change": "vs. 59,000 expected",
+              "tone": "up",
+              "note": "October · Dow Jones, via [CNBC](https://www.cnbc.com/2026/11/06/jobs-report-october-2026.html)"
+            },
+            {
+              "label": "Unemployment rate",
+              "value": "4.1%",
+              "change": "Down from 4.2%",
+              "tone": "up",
+              "note": "September was 4.2% · [BLS](https://www.bls.gov/news.release/empsit.htm)"
+            },
+            {
+              "label": "Average hourly earnings",
+              "value": "$38.00",
+              "change": "+0.4% month · +3.1% year",
+              "tone": "neutral",
+              "note": "Up 14 cents in October · [BLS](https://www.bls.gov/news.release/empsit.htm)"
+            },
+            {
+              "label": "Prior-month revisions",
+              "value": "+84,000",
+              "change": "August +53k, September +31k",
+              "tone": "up",
+              "note": "Combined, vs. earlier prints · [BLS](https://www.bls.gov/news.release/empsit.htm)"
+            }
+          ]
+        },
+        { "type": "label", "text": "Weekly claims" },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "label": "Initial claims",
+              "value": "189,000",
+              "change": "−13,000 from prior week",
+              "tone": "up",
+              "note": "Week ending Nov. 21 · [DOL](https://oui.doleta.gov/press/2026/112526.pdf)"
+            },
+            {
+              "label": "4-week average",
+              "value": "196,000",
+              "change": "Prior week revised to 202,000",
+              "tone": "muted",
+              "note": "Released Wednesday, Nov. 25 · [DOL](https://oui.doleta.gov/press/2026/112526.pdf)"
+            }
+          ]
+        },
+        { "type": "label", "text": "This week’s labor calendar" },
+        {
+          "type": "rows",
+          "items": [
+            {
+              "label": "Tue 12/1",
+              "text": "10:00 a.m. ET: JOLTS job openings for October. September stood at 7.52 million. Economists expect about 7.45 million, according to a Bloomberg survey compiled by [TD Economics](https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-11-27/upcoming.htm). Official date: [BLS](https://www.bls.gov/schedule/news_release/jolts.htm)."
+            },
+            {
+              "label": "Wed 12/2",
+              "text": "8:15 a.m. ET: ADP private payrolls for November. October’s official print was +86,000. Economists expect about 80,000 (Bloomberg, via [TD Economics](https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-11-27/upcoming.htm)). [ADP](https://mediacenter.adp.com/2026-11-04-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-86,000-Jobs-in-October)"
+            },
+            {
+              "label": "Thu 12/3",
+              "text": "8:30 a.m. ET: weekly jobless claims for the week ending Nov. 28. Economists expect about 193,000 (Bloomberg, via [TD Economics](https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-11-27/upcoming.htm)). Also Thursday: Challenger’s November report on announced job cuts."
+            },
+            {
+              "label": "Fri 12/4",
+              "text": "8:30 a.m. ET: November Employment Situation — payrolls, unemployment, and hourly earnings. Official date: [BLS](https://www.bls.gov/schedule/news_release/empsit.htm). Surveys cluster around 80,000 to 90,000 jobs, with unemployment expected to hold at 4.1% and hourly pay up about 0.3% on the month (Bloomberg, via [TD Economics](https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-11-27/upcoming.htm); [CNBC](https://www.cnbc.com/2026/11/27/treasury-yields-bonds-fed.html)/FactSet; [Axios](https://www.axios.com/2026/11/30/november-jobs-economic-data-preview))."
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "text": "October’s report was much stronger than expected, and Friday’s November jobs report is the last labor snapshot before the Fed’s Dec. 8–9 meeting. A second strong print — especially if wages stay firm — would add to the case for a rate hike; a result closer to that 80,000–90,000 range would leave the decision more finely balanced."
+        }
+      ]
+    },
+    {
+      "title": "This week",
+      "blocks": [
+        {
+          "type": "rows",
+          "items": [
+            {
+              "label": "Mon 11/30",
+              "text": "Last November trading session. Dallas Fed Manufacturing came in at +6.8 versus +10.5 expected and +13.4 prior, per Liz Ann Sonders. Rubrik reports after the close. Fed officials are in their blackout period through Dec. 10."
+            },
+            {
+              "label": "Tue 12/1",
+              "text": "10:00 a.m. ET: JOLTS job openings (October) and ISM Manufacturing. After the close: Marvell, Okta, Credo, and MongoDB, among others."
+            },
+            {
+              "label": "Wed 12/2",
+              "text": "8:15 a.m. ET: ADP private payrolls. After the close: Salesforce and Snowflake."
+            },
+            {
+              "label": "Thu 12/3",
+              "text": "8:30 a.m. ET: weekly jobless claims. 10:00 a.m.: ISM Services. Earnings: Kroger and Dollar General before the open; Ulta Beauty and Docusign after the close."
+            },
+            {
+              "label": "Fri 12/4",
+              "text": "8:30 a.m. ET: November Employment Situation — nonfarm payrolls, unemployment, and average hourly earnings. Economists polled by Dow Jones expect about 80,000 jobs, according to CNBC. 10:00 a.m.: University of Michigan sentiment (preliminary)."
+            },
+            {
+              "label": "Next week",
+              "text": "FOMC meets Dec. 8–9. The decision is due at 2:00 p.m. ET on Dec. 9, with a press conference at 2:30 p.m. CNBC notes that a stronger-than-expected jobs report could support a rate hike at that meeting."
+            }
+          ]
+        },
+        {
+          "type": "sources",
+          "text": "Sources: [BLS](https://www.bls.gov/schedule/2026/12_sched.htm) · [Federal Reserve](https://www.federalreserve.gov/newsevents/2026-december.htm) · [eOption](https://www.eoption.com/weekly-event-calendar-11-30-2026-12-04-2026/) · [CNBC](https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html) · [Seeking Alpha](https://seekingalpha.com/article/4972835-wall-street-week-ahead)"
+        }
+      ]
+    },
+    {
+      "title": "From X",
+      "blocks": [
+        {
+          "type": "note",
+          "text": "Verified posts from today by analysts and research firms. Paraphrased; not endorsements."
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "title": "Liz Ann Sonders",
+              "meta": "@LizAnnSonders",
+              "text": "Schwab’s chief investment strategist posted the Dallas Fed Manufacturing print: +6.8 versus +10.5 expected, with new orders at −1.0 and wages still firm at +24.3.",
+              "links": [
+                { "label": "View on X", "href": "https://x.com/LizAnnSonders/status/2127429564976771399" }
+              ]
+            },
+            {
+              "title": "Bespoke",
+              "meta": "@bespokeinvest",
+              "text": "The firm noted the S&P 500 advance/decline line was −150 even with SPY up more than 50 basis points, and asked whether it is “back to the AI vs. everything else trade.”",
+              "links": [
+                { "label": "View on X", "href": "https://x.com/bespokeinvest/status/2127439713267012078" }
+              ]
+            },
+            {
+              "title": "SentimenTrader",
+              "meta": "@sentimentrader",
+              "text": "The research firm said that by Friday, 73% of major country stock indexes it tracks were above their 10-day moving average, after none were on Wednesday — a 68-point breadth surge matched or exceeded only seven times since 2020.",
+              "links": [
+                { "label": "View on X", "href": "https://x.com/sentimentrader/status/2127421141933301913" }
+              ]
+            },
+            {
+              "title": "Tom Lee, Fundstrat",
+              "meta": "@fundstrat",
+              "text": "Lee wrote that positive inflections are hard to spot after three months of declines, but that “setup for next 12 months is very good for stocks.”",
+              "links": [
+                { "label": "View on X", "href": "https://x.com/fundstrat/status/2127411253828284876" }
+              ]
+            },
+            {
+              "title": "Jim Bianco",
+              "meta": "@biancoresearch",
+              "text": "Bianco noted the S&P 500 was down almost 8% from the Oct. 6 peak to the Nov. 24 close, and said drawdowns of that size have historically lined up with “some pretty big events.”",
+              "links": [
+                { "label": "View on X", "href": "https://x.com/biancoresearch/status/2127395091086209352" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Firm outlooks",
+      "blocks": [
+        {
+          "type": "cards",
+          "items": [
+            {
+              "title": "Charles Schwab",
+              "meta": "Nov. 13, 2026",
+              "text": "In Schwab’s Market Perspective, Liz Ann Sonders and colleagues wrote that headline indexes have looked relatively calm year to date — the S&P 500’s maximum drawdown was −9.1% as of that date — but that underneath there has been “intense churn and rotation.” On AI, they outline four scenarios (productivity boom, delayed payoff, inflationary boom, and deflationary bust). They said capex remains strong, while financing questions have risen and adoption is still early, and that midterm-related regulation and data-center opposition, plus a 22% drop this quarter in a Bloomberg AI supply-chain index, “raise the probability of a delayed payoff and a deflationary bust.” On bonds, they said many high-quality yields remain near the high end of their 20-year ranges. [Schwab](https://www.schwab.com/learn/story/stock-market-outlook)"
+            },
+            {
+              "title": "Fisher Investments (MarketMinder)",
+              "meta": "Nov. 20, 2026",
+              "text": "In “Taking Measure of the U.S. Market Correction,” Fisher’s editors wrote that, as of Nov. 20, the Nasdaq was down 18% from its Oct. 6 high and the S&P 500 was down 11.5% from the same peak. They described the slide as looking correction-like — sharp, sentiment-driven, and centered on tech and AI fears — and said it is usually unwise to sell in a knee-jerk way, because that can mean missing a rebound. They also noted that the slower, shallower decline in the MSCI World Index looks more like a classic rolling top, and said they were still studying whether a deeper, fundamental bear market is underway. This piece predates last week’s rebound. [MarketMinder](https://www.fisherinvestments.com/en-us/insights/market-commentary/taking-measure-of-the-us-market-correction)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The Motley Fool",
+      "blocks": [
+        {
+          "type": "cards",
+          "items": [
+            {
+              "title": "A December rate hike looks likely",
+              "text": "David Jagielski (Nov. 30) writes that seasonally adjusted PCE inflation came in at 3.8%, with core PCE at 3.3%, both well above the Fed’s 2% target, and that this “all but seals the deal” on another hike next week. He argues that any resulting pullback could create later buying opportunities. [Motley Fool](https://www.fool.com/investing/2026/11/30/the-latest-inflation-data-all-but-seals-the-deal-interest-rates-are-likely-going-up-in-december/)"
+            },
+            {
+              "title": "Buffett’s “greedy when others are fearful”",
+              "text": "Adria Cimino (Nov. 30) says that after the S&P 500 slipped into correction territory this month, now may be a time to follow that Buffett line — but only in businesses with durable long-term prospects, citing Amazon as an example that is tied to AI without depending on it entirely. [Motley Fool](https://www.fool.com/investing/2026/11/30/is-now-the-time-to-follow-warren-buffett-s-advice-and-be-greedy-when-others-are-fearful/)"
+            },
+            {
+              "title": "The VIX spike is a buy signal, with caveats",
+              "text": "Adam Levy (Nov. 29) notes the VIX recently closed above 30 for the first time since March and briefly breached 40 on Nov. 20 (it closed that day at 35.89). He says history often favors buying after such spikes, while warning the pain might not be over. [Motley Fool](https://www.fool.com/investing/2026/11/29/the-stock-market-fear-index-is-sending-a-clear-signal-to-investors/)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ideas to watch",
+      "blocks": [
+        {
+          "type": "ideas",
+          "disclaimer": "These are ideas to research, not personal financial advice, and not recommendations to buy or sell any stock.",
+          "items": [
+            {
+              "ticker": "NVDA",
+              "title": "Nvidia — a name to watch, not a call",
+              "text": "Up 1% on Monday after a roughly 20% rally last week on Huang’s return as CEO. Catalyst this week: his congressional hearings on national-security questions. [CNBC](https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html)"
+            },
+            {
+              "ticker": "TSLA",
+              "title": "Tesla",
+              "text": "Shares were up more than 1% after the Journal’s report that Tesla and SpaceX are nearing an all-stock merger. CLSA upgraded the stock to outperform from hold and lifted its target to $520 from $400, assuming a 35% premium in a deal. That is one firm’s view, and no deal has been announced. [CNBC](https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html)"
+            },
+            {
+              "ticker": "MU",
+              "title": "Micron",
+              "text": "Among the leaders in today’s AI-related bounce, up 6% as of CNBC’s 12:28 p.m. ET update, alongside gains in Anthropic, AMD, and Oracle. [CNBC](https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html)"
+            },
+            {
+              "ticker": "MRVL",
+              "title": "Marvell Technology",
+              "text": "Reports after Tuesday’s close — one of the week’s key semiconductor earnings. [Seeking Alpha](https://seekingalpha.com/article/4972835-wall-street-week-ahead) · [eOption](https://www.eoption.com/weekly-event-calendar-11-30-2026-12-04-2026/)"
+            },
+            {
+              "ticker": "CRM",
+              "title": "Salesforce",
+              "text": "Reports after Wednesday’s close, with Snowflake also on Wednesday’s after-hours calendar. [Seeking Alpha](https://seekingalpha.com/article/4972835-wall-street-week-ahead) · [eOption](https://www.eoption.com/weekly-event-calendar-11-30-2026-12-04-2026/)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "disclaimer": "This briefing is for general information only. It is not personal financial, investment, tax, or legal advice, and it is not a recommendation to buy, sell, or hold any security. “Ideas to watch” and firm or analyst comments are starting points for your own research, not advice tailored to anyone’s situation. Markets move, and figures here are time-stamped snapshots. Past performance does not predict future results.",
+  "footer": "Sample midday briefing for Mon, Nov 30, 2026, sent only to Andrew. All times U.S. Eastern. The cash session closes at 4:00 p.m."
+}
